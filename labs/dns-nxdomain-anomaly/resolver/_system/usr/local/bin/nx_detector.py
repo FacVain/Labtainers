@@ -4,7 +4,7 @@
 DNS responses -> dns_monitor.py -> dns_log.csv -> nx_detector.py
     -> count NXDOMAINs and different failed names per client
     -> threshold or behavior check -> terminal + alerts.log
-    -> with --respond -> mitigate.sh -> RPZ quarantine
+    -> with --respond -> mitigate.sh -> quarantine (RPZ on the resolver, iptables on the router)
 
 Usage:
   nx_detector.py --mode threshold
