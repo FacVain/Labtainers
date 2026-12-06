@@ -105,7 +105,7 @@ def main():
     parser.add_argument("--alerts-file", default=DEFAULT_ALERTS)
     parser.add_argument("--append", action="store_true", help="keep alerts from earlier runs")
     parser.add_argument("--stats", action="store_true", help="show peak counts without writing alerts")
-    parser.add_argument("--ignore", default="172.30.0.10,172.30.0.20",
+    parser.add_argument("--ignore", default="172.30.20.10,172.30.20.20",
                         help="comma-separated server IPs to exclude")
     args = parser.parse_args()
 

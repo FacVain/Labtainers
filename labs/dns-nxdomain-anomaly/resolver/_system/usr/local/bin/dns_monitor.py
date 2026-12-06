@@ -5,7 +5,7 @@ Sniffs DNS *responses* leaving the resolver and writes one CSV line per
 response:
 
     ts,client,qname,qtype,rcode
-    1731070000.123,172.30.0.103,qkzjfwta.lab,A,3
+    1731070000.123,172.30.10.103,qkzjfwta.lab,A,3
 
 rcode 0 = NOERROR, 3 = NXDOMAIN, 2 = SERVFAIL, 5 = REFUSED.
 
