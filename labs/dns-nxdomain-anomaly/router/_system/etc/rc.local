@@ -9,4 +9,6 @@ echo 1 > /proc/sys/net/ipv4/ip_forward 2>/dev/null
 route del default 2>/dev/null
 route del -host 172.17.0.1 2>/dev/null
 echo "nameserver 172.30.20.10" > /etc/resolv.conf
+# DNS policy: clients may only use the resolver.
+/usr/local/bin/fwpolicy.sh apply
 exit 0
