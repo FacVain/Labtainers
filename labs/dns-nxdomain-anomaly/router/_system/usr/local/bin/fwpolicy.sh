@@ -26,6 +26,11 @@ INPUT tcp 853
 RULES
 }
 
+if [ -z "$DRYRUN" ] && [ "$(id -u)" -ne 0 ]; then
+    echo "Run with sudo."
+    exit 1
+fi
+
 case "$1" in
   apply)
     rules | while read -r chain proto port extra; do
